@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Categories page</title>
+    <link rel="stylesheet" href="../../css/categories.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200">
+</head>
+
+
+<body>
+    
+    <header>
+        <div class="logo">
+            <img src="../../img/Logo/logo.png" alt="logo">
+        </div>
+        <nav>
+            <a href="../../index.html">Home</a>
+            <a href="../Books/books_page.html">Library</a>
+            <a href="#" class="page">Categories</a>
+            <a href="../About/about_page.html">About</a>
+        </nav>
+        <div class="action">
+            <input type="search" name="search" placeholder="Search...">
+            <span class="material-symbols-outlined icon1">
+                person
+            </span>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <h1>Browse the Collection</h1>
+            <div class="h-pf">
+                <p>Explore our curated selection of 24 disciplines, ranging from classical 
+                    literature to contemporary scientific research.
+                </p>
+                <form action="#" method="get">
+                    <label for="sort">Sort by:</label>
+                    <select name="user-sort" id="sort">
+                        <option value="popularity">Popularity</option>
+                        <option value="newest">Newest</option>
+                        <option value="oldest">Oldest</option>
+                        <option value="author">Author</option>
+                    </select>
+                </form>
+            </div>
+            <div class="line"></div>
+        </section>
+
+        <section class="trending">
+            <div class="t-header">
+                <div>
+                    <span class="material-symbols-outlined icon2">
+                        auto_stories
+                    </span>
+                    <h2>Trending Categories</h2>
+                </div>
+                <a href="#">View all trends <span class="material-symbols-outlined arrow"> arrow_forward </span></a>
+            </div>
+            <div class="t-cards">
+                <!-- 1 -->
+                <div class="card-content bg-literature">
+                    <div class="badge1">TOP RATED</div>
+                    <div class="title">Literature</div>
+                    <div class="amount">450 Volumes</div>
+                    <div class="tags">
+                        <span class="tag">Classics</span>
+                        <span class="tag">Modren</span>
+                    </div>
+                </div>
+                <!-- 2 -->
+                <div class="card-content bg-history">
+                    <div class="title">History</div>
+                    <div class="amount">890 Volumes</div>
+                    <div class="tags">
+                        <span class="tag">World War</span>
+                        <span class="tag">Ancient</span>
+                    </div>
+                </div>
+                <!-- 3 -->
+                <div class="card-content bg-science">
+                    <div class="badge2">NEW</div>
+                    <div class="title">Science</div>
+                    <div class="amount">320 Volumes</div>
+                    <div class="tags">
+                        <span class="tag">Physics</span>
+                        <span class="tag">Cosmology</span>
+                    </div>
+                </div>
+                <!-- 4 -->
+                <div class="card-content bg-arts">
+                    <div class="title">Arts & Design</div>
+                    <div class="amount">215 Volumes</div>
+                    <div class="tags">
+                        <span class="tag">Painting</span>
+                        <span class="tag">Architecture</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="fiction">
+            <div class="headers">
+                <h2>Fiction</h2>
+                <div class="h-line"></div>
+            </div>
+            <div class="sections">
+                <!-- 1 -->
+                <div class="s-content">
+                    <div class="s-icon">
+                        <span class="material-symbols-outlined fn-icons">
+                            rocket_launch
+                        </span>
+                    </div>
+                    <div class="s-title">Science Fiction</div>
+                    <div class="s-discription">Time travel, space opera, cyberpunk.</div>
+                    <div class="line"></div>
+                    <div class="s-amount">156 Books</div>
+                </div>
+                <!-- 2 -->
+                <div class="s-content">
+                    <div class="s-icon">
+                        <span class="material-symbols-outlined fn-icons">
+                            local_activity
+                        </span>
+                    </div>
+                    <div class="s-title">Mystery</div>
+                    <div class="s-discription">Crime, detective fiction, thriller.</div>
+                    <div class="line"></div>
+                    <div class="s-amount">210 Books</div>
+                </div>
+                <!-- 3 -->
+                <div class="s-content">
+                    <div class="s-icon">
+                        <span class="material-symbols-outlined fn-icons">
+                            castle
+                        </span>
+                    </div>
+                    <div class="s-title">Fantasy</div>
+                    <div class="s-discription">Magic, myth, supernatural worlds.</div>
+                    <div class="line"></div>
+                    <div class="s-amount">340 Books</div>
+                </div>
+                <!-- 4 -->
+                <div class="s-content">
+                    <div class="s-icon">
+                        <span class="material-symbols-outlined fn-icons">
+                            theater_comedy
+                        </span>
+                    </div>
+                    <div class="s-title">Drama & plays</div>
+                    <div class="s-discription">Theatrical scripts, tragicomedy.</div>
+                    <div class="line"></div>
+                    <div class="s-amount">85 Books</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="non-fiction">
+            <div class="headers">
+                <h2>Non-Fiction</h2>
+                <div class="h-line"></div>
+            </div>
+            <div class="sections">
+                <!-- 1 -->
+                <div class="s-content">
+                    <div class="s-icon">
+                        <span class="material-symbols-outlined fn-icons">
+                            psychology
+                        </span>
+                    </div>
+                    <div class="s-title">Philosophy</div>
+                    <div class="s-discription">Ethics, logic, metaphysics.</div>
+                    <div class="line"></div>
+                    <div class="s-amount">124 Books</div>
+                </div>
+                <!-- 2 -->
+                <div class="s-content">
+                    <div class="s-icon">
+                        <span class="material-symbols-outlined fn-icons">
+                            person_book
+                        </span>
+                    </div>
+                    <div class="s-title">Biography</div>
+                    <div class="s-discription">Memoris, autobiographies.</div>
+                    <div class="line"></div>
+                    <div class="s-amount">302 Books</div>
+                </div>
+                <!-- 3 -->
+                <div class="s-content">
+                    <div class="s-icon">
+                        <span class="material-symbols-outlined fn-icons">
+                            attach_money
+                        </span>
+                    </div>
+                    <div class="s-title">Economics</div>
+                    <div class="s-discription">Micro, macro, development.</div>
+                    <div class="line"></div>
+                    <div class="s-amount">198 Books</div>
+                </div>
+                <!-- 4 -->
+                <div class="s-content">
+                    <div class="s-icon">
+                        <span class="material-symbols-outlined fn-icons">
+                            menu_book
+                        </span>
+                    </div>
+                    <div class="s-title">Essays</div>
+                    <div class="s-discription">Critical, personal, academic.</div>
+                    <div class="line"></div>
+                    <div class="s-amount">110 Books</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="interests">
+            <div class="headers">
+                <h2>More Interests</h2>
+                <div class="h-line"></div>
+            </div>
+            <div class="types">
+                <!-- 1 -->
+                <div class="type-content">
+                    <span class="material-symbols-outlined in-icons">
+                        code
+                    </span>
+                    <div class="type-title">Copmuter Science</div>
+                </div>
+                <!-- 2 -->
+                <div class="type-content">
+                    <span class="material-symbols-outlined in-icons">
+                        travel_explore
+                    </span>
+                    <div class="type-title">Travel</div>
+                </div>
+                <!-- 3 -->
+                <div class="type-content">
+                    <span class="material-symbols-outlined in-icons">
+                        restaurant
+                    </span>
+                    <div class="type-title">Cooking</div>
+                </div>
+                <!-- 4 -->
+                <div class="type-content">
+                    <span class="material-symbols-outlined in-icons">
+                        health_and_safety
+                    </span>
+                    <div class="type-title">Health & Fitness</div>
+                </div>
+                <!-- 5 -->
+                <div class="type-content">
+                    <span class="material-symbols-outlined in-icons">
+                        child_care
+                    </span>
+                    <div class="type-title">Children's Books</div>
+                </div>
+                <!-- 6 -->
+                <div class="type-content">
+                    <span class="material-symbols-outlined in-icons">
+                        self_improvement
+                    </span>
+                    <div class="type-title">Self-Help</div>
+                </div>
+                <!-- 7 -->
+                <div class="type-content">
+                    <span class="material-symbols-outlined in-icons">
+                        park
+                    </span>
+                    <div class="type-title">Gardening</div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="f-logo">
+            <img src="../../img/Logo/logo.png" alt="logo">
+        </div>
+        <div class="links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Help Center</a>
+        </div>
+        <div class="copyright">
+            <p>&copy; 2026 CFour Inc.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

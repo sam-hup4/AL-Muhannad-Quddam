@@ -1,0 +1,443 @@
+/* =========================
+   Global Reset & Base Styles
+   ========================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #f8f6f2;
+}
+
+/* =========================
+   Header Section
+   ========================= */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 12px 35px;
+    background-color: #f8f6f2;
+    border-bottom: 1px solid #eae7e1;
+}
+
+/* Logo */
+.logo{
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.logo img{
+    width: 150px;
+}
+
+/* Navigation */
+nav {
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    font-size: 12px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #8b6a4f;
+}
+
+nav a:hover {
+    color: #ec741f;
+    text-decoration: underline;
+}
+
+/* Active Page */
+.page {
+    font-size: 14px;
+    color: #ec741f;
+    text-decoration: underline;
+}
+
+/* ----- Action Bar ----- */
+.action {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+/* Search Input */
+.action input {
+    width: 90%;
+    padding: 5px 10px;
+
+    background-color: #fff;
+    color: #3d2b14;
+
+    border-radius: 50px;
+    border: 1px solid #ddd8cf;
+    outline: none;
+
+    box-shadow: 0 3px 10px #0000000e;
+}
+
+.action input::placeholder {
+    font-size: 12px;
+    color: #874211a0;
+}
+
+/* Icons Base */
+.material-symbols-outlined {
+    font-variation-settings:
+        'FILL' 1,
+        'wght' 400,
+        'GRAD' 0,
+        'opsz' 24;
+}
+
+/* Search Icon */
+.icon1 {
+    padding: 4px;
+    transform: scale(0.9);
+
+    cursor: pointer;
+    color: #fff;
+    background-color: #e0870a;
+    border-radius: 50px;
+
+    box-shadow: 0 3px 10px rgba(0,0,0,0.096);
+
+    display: inline-block;
+}
+
+/* =========================
+   Main Section
+   ========================= */
+main {
+    display: flex;
+    flex-direction: column;
+    padding: 35px 100px;
+}
+
+/* =========================
+   Hero Section
+   ========================= */
+.hero {
+    padding-bottom: 25px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.hero h1 {
+    font-size: 40px;
+    color: #1c1c1c;
+}
+
+.hero p {
+    font-size: 15px;
+    line-height: 1.3;
+    white-space: pre;
+    color: #ad8363;
+}
+
+/* =========================
+   Contact / Help Section
+   ========================= */
+.form-s {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+
+    border-radius: 8px;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.154);
+}
+
+/* ----- Form Left Side ----- */
+.left {
+    height: 500px;
+    background-color: #ffffff;
+}
+
+form {
+    padding: 35px 35px 35px 30px;
+    display: flex;
+    flex-direction: column;
+    /* flex-wrap: wrap; */
+}
+
+/* Top Inputs */
+.top {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 5px;
+    margin-bottom: 20px;
+}
+
+.top input {
+    margin-top: 5px;
+    padding: 8px 11px;
+
+    background-color: #fdfaf5;
+    border-radius: 5px;
+    border: 1px solid #e6e3dc;
+    outline: none;
+}
+
+.top input::placeholder {
+    font-size: 12px;
+    color: #8b4d21a0;
+}
+
+/* Labels */
+label {
+    font-size: 12px;
+    font-weight: bold;
+    color: #2a2a2a;
+}
+
+/* Middle Form Content */
+.middle select,
+.middle textarea {
+    width: 100%;
+    margin: 5px 0 20px;
+
+    padding: 8px 11px;
+    background-color: #fdfaf5;
+
+    border-radius: 5px;
+    border: 1px solid #e6e3dc;
+    outline: none;
+}
+
+.middle textarea {
+    height: 120px;
+}
+
+.middle textarea::placeholder {
+    font-size: 12px;
+    color: #8b4d21a0;
+}
+
+/* Submit Button */
+.middle button {
+    display: flex;
+    align-items: center;
+
+    margin-bottom: 30px;
+    padding: 10px 30px;
+
+    font-weight: bold;
+    color: #fff;
+
+    background-color: #c08a3d;
+    border: none;
+    border-radius: 5px;
+
+    cursor: pointer;
+    transition: 0.4s;
+}
+
+.middle button:hover {
+    background-color: #a8742f;
+}
+.icon5{
+    display: inline-block;
+    transform: scale(0.5);
+}
+
+/* Divider Line */
+.line {
+    margin-bottom: 30px;
+    border-bottom: 1px solid #eae7e1;
+}
+
+/* Bottom Text */
+.bottom p {
+    font-size: 12px;
+    color: #ad8363;
+}
+
+.bottom span,
+.bottom span a {
+    font-size: 13px;
+    color: rgb(206, 99, 22);
+    text-decoration: none;
+}
+
+.bottom span a:hover {
+    color: #ec741f;
+    text-decoration: underline;
+}
+
+/* =========================
+   Info Right Side
+   ========================= */
+.right {
+    height: 500px;
+    background-color: #fff;
+    border-radius: 8px;
+    padding: 1px 1px 1px 0;
+}
+
+/* Right Background */
+.back {
+    width: 100%;
+    height: 100%;
+    padding: 35px 30px;
+
+    background-color: #fcf5ef;
+    border-radius: 0 8px 8px 0;
+}
+
+.right h2 {
+    margin-bottom: 20px;
+    color: #1d0d01;
+}
+
+/* Contact Info */
+.r-info {
+    padding-left: 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.icon2,
+.icon3,
+.icon4 {
+    display: inline-block;
+
+    padding: 5px;
+    transform: scale(1.5);
+
+    color: #c08a3d;
+    background-color: #fff;
+    border-radius: 50px;
+
+    box-shadow: 0 3px 20px rgba(0,0,0,0.096);
+}
+
+.info div {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+}
+
+.info span {
+    font-size: 12px;
+    font-weight: bold;
+    color: rgb(180, 103, 48);
+}
+
+/* Follow Section */
+.follow {
+    margin: 30px 0 50px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.follow h4 {
+    font-size: 15px;
+}
+
+.social {
+    padding-left: 10px;
+    display: flex;
+    gap: 20px;
+}
+.social i{
+    font-size: 25px;
+    padding: 5px;
+
+    color: #8c5200;
+    background-color: white;
+    border-radius: 50px;
+    
+    box-shadow: 0 3px 20px rgba(0,0,0,0.096);
+}
+
+/* Decorative Image */
+.back .img {
+    height: 25%;
+    padding: 80px 0 0 20px;
+
+    font-size: 12px;
+    font-weight: bold;
+    color: rgba(226,225,225,0.781);
+
+    border-radius: 8px;
+    background-image:
+        linear-gradient(#f0ece686),
+        url(../img/Contact_img/shelf.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* =========================
+   Footer Section
+   ========================= */
+footer {
+    width: 100%;
+    height: 50px;
+
+    margin: 10px 0;
+    font-size: 12px;
+    color: #8b6a4f;
+
+    display: grid;
+    place-items: center;
+}
+
+
+/* ================
+Responsive Section
+================== */
+@media(max-width: 576px){
+    header{
+        padding: 12px 25px;
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        gap: 15px;
+    }
+    nav{
+        display: none;
+    }
+    main{
+        padding: 35px 25px;
+    }
+    .hero h1{
+        font-size: 25px;
+    }
+    .hero p{
+        white-space: normal;
+        font-size: 10px;
+        text-align: justify;
+    }
+    .form-s{
+        grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    }
+    .left{
+        height: auto;
+    }
+    .middle button{
+        font-size: 11px;
+        padding: 5px 10px;
+    }
+}
